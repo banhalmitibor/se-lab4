@@ -1,0 +1,3 @@
+GT4500,1,0,1,0  #Egy űrhajó aminek mindkét ágyújában 1 lövés van.
+TORPEDO,ALL #Mindkettő megpróbál lőni és tud is
+TORPEDO,ALL #Egyik sem tud lőni

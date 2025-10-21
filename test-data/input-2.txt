@@ -1,0 +1,3 @@
+GT4500,0,0,1,0 #Az elsőt a secondary kell hogy lője, mert a primary üres
+TORPEDO,SINGLE
+TORPEDO,SINGLE #A másodikat nem tudja kilőni, mert már mindkettő üres

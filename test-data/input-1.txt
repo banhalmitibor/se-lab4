@@ -1,0 +1,3 @@
+GT4500,10,0,10,1
+TORPEDO,SINGLE
+TORPEDO,SINGLE #A második lövés a secondary kell hogy lője, és az hibás lesz
