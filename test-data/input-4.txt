@@ -1,0 +1,2 @@
+GT4500,10,1,10,0 #Létrehozunk egy űrhajót, aminek az elsődleges ágyúja nem tud lőni, de a másodlagos igen. Azt várjuk, hogy a másodlagos sem fog lőni a hiba után a specifikáció szerint
+TORPEDO,SINGLE

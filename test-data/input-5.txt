@@ -1,0 +1,3 @@
+GT4500,10,0,0,0 #A másodlagost üresen hozzuk létre.Így az első lövés után azt nem tudja lőni, szóval megint megpóbálja majd lőni az elsőt
+TORPEDO,SINGLE
+TORPEDO,SINGLE
